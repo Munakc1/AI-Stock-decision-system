@@ -1,0 +1,6 @@
+venv/
+data/
+models/
+images/
+__pycache__/
+*.pkl
